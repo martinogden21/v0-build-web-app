@@ -1,0 +1,181 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  /* Updated to use company brand colors: Oxford Blue with Silver Lake mid-blue accent */
+
+  /* Backgrounds - Alice Blue for light, white for cards */
+  --background: oklch(0.95 0.02 250); /* Alice Blue #E6F0FF */
+  --foreground: oklch(0.12 0.04 250); /* Oxford Blue #0A192F */
+
+  --card: oklch(1 0 0); /* White */
+  --card-foreground: oklch(0.12 0.04 250); /* Oxford Blue */
+
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.12 0.04 250);
+
+  /* Primary - Oxford Blue */
+  --primary: oklch(0.12 0.04 250); /* Oxford Blue #0A192F */
+  --primary-foreground: oklch(1 0 0); /* White */
+
+  /* Secondary - Yale Blue */
+  --secondary: oklch(0.28 0.06 250); /* Yale #284063 */
+  --secondary-foreground: oklch(1 0 0);
+
+  /* Muted - Periwinkle */
+  --muted: oklch(0.88 0.03 250); /* Periwinkle #CDE1FF */
+  --muted-foreground: oklch(0.45 0.08 250); /* Lapis */
+
+  /* Accent changed from Harvest Gold to Silver Lake mid-blue */
+  --accent: oklch(0.6 0.1 250); /* Silver Lake #638dcb */
+  --accent-foreground: oklch(1 0 0); /* White for better contrast */
+
+  --destructive: oklch(0.577 0.245 27.325);
+  --destructive-foreground: oklch(1 0 0);
+
+  /* Success - keep green */
+  --success: oklch(0.65 0.19 160);
+  --success-foreground: oklch(1 0 0);
+
+  /* Warning changed to Jordy blue instead of gold */
+  --warning: oklch(0.7 0.12 250); /* Jordy #80b3ff */
+  --warning-foreground: oklch(0.12 0.04 250);
+
+  /* Borders - Baby Blue Eyes 2 */
+  --border: oklch(0.85 0.04 250); /* Baby Blue Eyes 2 #B3D2FF */
+  --input: oklch(0.85 0.04 250);
+
+  /* Ring - Silver Lake */
+  --ring: oklch(0.6 0.1 250); /* Silver Lake #638dcb */
+
+  /* Charts - using only blues from the palette */
+  --chart-1: oklch(0.6 0.1 250); /* Silver Lake */
+  --chart-2: oklch(0.7 0.12 250); /* Jordy */
+  --chart-3: oklch(0.45 0.08 250); /* Lapis */
+  --chart-4: oklch(0.75 0.08 250); /* Baby Blue Eyes 1 */
+  --chart-5: oklch(0.28 0.06 250); /* Yale */
+
+  --radius: 0.625rem;
+
+  /* Sidebar - Oxford Blue background with Silver Lake accent */
+  --sidebar: oklch(0.12 0.04 250); /* Oxford Blue */
+  --sidebar-foreground: oklch(1 0 0); /* White */
+  --sidebar-primary: oklch(0.6 0.1 250); /* Silver Lake */
+  --sidebar-primary-foreground: oklch(1 0 0);
+  --sidebar-accent: oklch(0.28 0.06 250); /* Yale */
+  --sidebar-accent-foreground: oklch(1 0 0);
+  --sidebar-border: oklch(0.28 0.06 250); /* Yale */
+  --sidebar-ring: oklch(0.6 0.1 250);
+}
+
+.dark {
+  /* Dark mode using darker blues with Silver Lake accents */
+  --background: oklch(0.12 0.04 250); /* Oxford Blue */
+  --foreground: oklch(0.95 0.02 250); /* Alice Blue */
+
+  --card: oklch(0.2 0.05 250); /* Slightly lighter than Oxford */
+  --card-foreground: oklch(0.95 0.02 250);
+
+  --popover: oklch(0.2 0.05 250);
+  --popover-foreground: oklch(0.95 0.02 250);
+
+  /* Primary in dark mode changed to Silver Lake */
+  --primary: oklch(0.6 0.1 250); /* Silver Lake */
+  --primary-foreground: oklch(1 0 0);
+
+  --secondary: oklch(0.45 0.08 250); /* Lapis */
+  --secondary-foreground: oklch(0.95 0.02 250);
+
+  --muted: oklch(0.28 0.06 250); /* Yale */
+  --muted-foreground: oklch(0.7 0.12 250); /* Jordy */
+
+  /* Accent changed to Silver Lake */
+  --accent: oklch(0.6 0.1 250); /* Silver Lake */
+  --accent-foreground: oklch(1 0 0);
+
+  --destructive: oklch(0.396 0.141 25.723);
+  --destructive-foreground: oklch(0.95 0.02 250);
+
+  --success: oklch(0.6 0.17 160);
+  --success-foreground: oklch(0.95 0.02 250);
+
+  /* Warning changed to Jordy blue */
+  --warning: oklch(0.7 0.12 250); /* Jordy */
+  --warning-foreground: oklch(1 0 0);
+
+  --border: oklch(0.28 0.06 250); /* Yale */
+  --input: oklch(0.28 0.06 250);
+  --ring: oklch(0.6 0.1 250);
+
+  /* Charts using only blues */
+  --chart-1: oklch(0.7 0.12 250); /* Jordy */
+  --chart-2: oklch(0.6 0.1 250); /* Silver Lake */
+  --chart-3: oklch(0.75 0.08 250); /* Baby Blue Eyes 1 */
+  --chart-4: oklch(0.45 0.08 250); /* Lapis */
+  --chart-5: oklch(0.28 0.06 250); /* Yale */
+
+  /* Sidebar with Silver Lake accent */
+  --sidebar: oklch(0.08 0.03 250); /* Darker than Oxford */
+  --sidebar-foreground: oklch(0.95 0.02 250);
+  --sidebar-primary: oklch(0.6 0.1 250); /* Silver Lake */
+  --sidebar-primary-foreground: oklch(1 0 0);
+  --sidebar-accent: oklch(0.28 0.06 250);
+  --sidebar-accent-foreground: oklch(0.95 0.02 250);
+  --sidebar-border: oklch(0.28 0.06 250);
+  --sidebar-ring: oklch(0.6 0.1 250);
+}
+
+@theme inline {
+  /* optional: --font-sans, --font-serif, --font-mono if they are applied in the layout.tsx */
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-success: var(--success);
+  --color-success-foreground: var(--success-foreground);
+  --color-warning: var(--warning);
+  --color-warning-foreground: var(--warning-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
